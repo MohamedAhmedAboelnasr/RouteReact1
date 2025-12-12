@@ -1,0 +1,70 @@
+.home {
+    background-color: #1abc9c;
+}
+
+.image-box {
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(26, 188, 156, 0.8); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.image-box:hover .overlay {
+  opacity: 1;
+}
+
+.plus {
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+}
+.home image {
+  width: 20px;
+  height: 20px;
+}
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.popup-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.navbar .nav-link.active {
+  background-color: #1abc9c;   /* your green color */
+  color: white !important;
+  padding: 6px 16px;
+  border-radius: 50px;         /* pill shape */
+  transition: 0.3s ease;
+}
+
+.navbar .nav-link.active:hover {
+  background-color: #17a589;   /* slightly darker hover */
+}
